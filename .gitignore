@@ -1,0 +1,53 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# VSCode settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+*.out
+
+# Data files
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.h5
+*.db
+*.sqlite
+
+# Model artifacts
+*.pkl
+*.joblib
+*.hdf5
+
+# Environment files
+*.env
+.env.*
+
+# OS-specific
+*.swp
+*.swo
+
+# Exported scripts
+*.nbconvert.py
+
